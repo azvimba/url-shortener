@@ -1,6 +1,6 @@
 # Url shortner
 This is a basic url shortener
-This is a dev demo, NOT suityable for production
+This is a dev demo, NOT suitable for production
 
 ## Set up
 

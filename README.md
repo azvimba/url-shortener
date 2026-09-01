@@ -12,7 +12,7 @@ This is a dev demo, NOT suitable for production
 ## Prerequisite
 Make sure tailwindcss and sqllite3 are available
 
-## Clone repositoty
+## Clone repositoty
 ```
 git clone https://github.com/azvimba/url-shortener.git
 ```

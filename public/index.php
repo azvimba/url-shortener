@@ -142,7 +142,7 @@ if ($path === '/generate' && $_SERVER['REQUEST_METHOD'] === 'POST' && !empty($ur
 
                     shortUrlLink.addEventListener('click', (event) => {
                         event.preventDefault();
-                        window.location.href = data.fullUrl;
+                        window.open(data.fullUrl, '_blank');
                     });
                 } else {
                     resultText.textContent = data.error ?? 'Failed to generate short URL';

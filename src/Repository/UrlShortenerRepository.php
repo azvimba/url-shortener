@@ -14,13 +14,13 @@ class UrlShortenerRepository
         $this->database = new Database();
     }
 
-    public function findOrCreate(string $url): string
+    public function findOrCreate(string $url, ?string $expiresAt): string
     {
         $shortenedUrl = $this->findByLongUrl($url);
 
         if ($shortenedUrl === null) {
             $shortenedUrl = $this->generateShortenedUrl();
-            $this->database->insert($url, $shortenedUrl);
+            $this->database->insert($url, $shortenedUrl, $expiresAt);
         }
 
         return $this->baseUrl . $shortenedUrl;

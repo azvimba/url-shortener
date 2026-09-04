@@ -7,7 +7,7 @@ require_once __DIR__ . '/Database.php';
 class UrlShortenerRepository
 {
     private Database $database;
-    private string $baseUrl = 'http://localhost:8000/'; 
+    private string $baseUrl = 'https://tiny.io/';
 
     public function __construct()
     {
